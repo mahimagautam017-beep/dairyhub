@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <style>
+    body {
+        font-family: Arial;
+        background: #f2f2f2;
+        text-align: center;
+    }
+
+    table {
+        margin: auto;
+        border-collapse: collapse;
+        width: 80%;
+        background: white;
+    }
+
+    th, td {
+        padding: 10px;
+        border: 1px solid #ccc;
+    }
+
+    th {
+        background: green;
+        color: white;
+    }
+
+    a {
+        text-decoration: none;
+        color: blue;
+    }
+</style>
+</head>   
+<body>
+
+<h2>Customer List</h2>
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Phone</th>
+        <th>Address</th>
+        <th>Action</th>
+    </tr>
+
+    {% for c in customers %}
+    <tr>
+        <td>{{ c[0] }}</td>
+        <td>{{ c[1] }}</td>
+        <td>{{ c[2] }}</td>
+        <td>{{ c[3] }}</td>
+        <td><a href="edit_customer/{{c[0]}}">edit</a></td>   
+        <td><a href="delete_customer/{{c[0]}}">Delete</a></td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+</body>
+</html>

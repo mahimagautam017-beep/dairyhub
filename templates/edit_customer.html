@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Edit Customer</h2>
+
+<form action="/update_customer" method="POST">
+    <input type="hidden" name="id" value="{{ customer[0] }}">
+
+    Name: <input name="name" value="{{ customer[1] }}"><br><br>
+    Phone: <input name="phone" value="{{ customer[2] }}"><br><br>
+    Address: <input name="address" value="{{ customer[3] }}"><br><br>
+
+    <button type="submit">Update</button>
+</form>
+
+</body>
+</html>
